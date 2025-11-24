@@ -1,0 +1,35 @@
+FILES TO PUSH TO GITHUB (gzinyenya/lassoapp)
+=============================================
+
+REQUIRED FILES (Must include):
+-------------------------------
+✅ app.py                    - Main application
+✅ requirements.txt          - Dependencies
+✅ .gitignore                - Git ignore rules
+✅ README.md                 - Project documentation
+
+RECOMMENDED FILES (Include these):
+----------------------------------
+✅ run_app.bat               - Quick start script
+✅ QUICK_START.md            - Quick deployment guide
+✅ STREAMLIT_CLOUD_DEPLOY.md - Deployment instructions
+✅ PUSH_TO_GITHUB.md         - This guide
+✅ DEPLOYMENT_CHECKLIST.md   - Deployment checklist
+
+OPTIONAL FILES (Can include):
+------------------------------
+✅ QUICK_PUSH.md             - Quick push guide
+
+DO NOT PUSH (Already in .gitignore):
+-------------------------------------
+❌ __pycache__/              - Python cache (auto-ignored)
+❌ test_app.py               - Test files (auto-ignored)
+❌ test_features.py          - Test files (auto-ignored)
+❌ validate_app.py          - Test files (auto-ignored)
+❌ FEATURE_TEST_RESULTS.md   - Test results (auto-ignored)
+❌ LOCAL_TESTING.md          - Test documentation (auto-ignored)
+
+YOUR REPOSITORY URL:
+--------------------
+https://github.com/gzinyenya/lassoapp
+
